@@ -1,0 +1,155 @@
+
+*{
+    font-family: "Roboto Flex", sans-serif;
+    
+}
+
+body {
+    overflow-x: hidden;
+}
+.header {
+    
+    width: 100%;
+    height: 500px;
+    background-image: url('./asset/images/coffee.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+
+
+
+.header > h1,.header > p,.btn {
+    position: relative;
+    left: 50%;
+    top: 50px;
+    color: whitesmoke;
+    
+}
+
+.header h1 {
+    font-size: 4em;
+}
+
+.header p {
+    font-size: 2em;
+}
+
+.btn {
+    background-color: #d63644fb;
+    width: 120px;
+    font-size: 18px;
+    border: none;
+    padding: 8px 14px;
+    cursor: pointer;
+    transition: background-color 0.25s;
+}
+
+.btn:hover {
+    background-color: rgb(228, 19, 19);
+}
+
+.about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.about > h2 {
+    font-size: 3em;
+    margin: 10px;
+}
+
+.about > p, .list {
+    font-size: 20px;
+}
+
+.list li{
+    margin: 5px;
+}
+
+.gallery {
+    position: relative;
+    text-align: center;
+}
+
+.gallery h2 {
+    font-size: 3em;
+}
+
+.first-image {
+    width: 200px;
+    height: 200px;
+}
+
+.first-image {
+    margin: 8px;
+}
+
+.pricing {
+    display: flex;
+    justify-content: center;
+}
+
+.heading-price {
+    text-align: center;
+    font-size: 3em;
+}
+
+.product-container {
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    text-align: center;
+    margin: 10px;
+}
+
+.product-container > p {
+    font-size: 22px;
+}
+
+.btns {
+    background-color: #d63644fb;
+    width: 120px;
+    font-size: 18px;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    cursor: pointer;
+    transition: background-color 0.25s;
+}
+
+.btns:hover {
+    background-color: rgb(228, 19, 19);
+}
+
+.footer {
+    background-image: url("./asset/images/pexels-pixelcop-2680270.jpg");
+    width: 100%;
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    
+    
+}
+
+.footer a img, .footer p img {
+    width: 50px;
+    margin-left: 30px;
+    
+    
+}
+
+.footer .tele, .footer a,h3 {
+    color: white;
+    margin-left: 10px;
+}
+
+.Contact {
+    margin-left: 30px;
+    font-size: 25px;
+}
+
